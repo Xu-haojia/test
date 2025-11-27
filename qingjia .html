@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+  <meta charset="UTF-8">
+  <title>请假管理</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <style>
+    body { 
+      font-family: Arial, sans-serif; 
+      margin: 0;
+      padding: 0;
+      font-size: 1em; 
+    }
+
+    .header {
+      background-color: #f0f8ff;
+      padding: 1em;
+    }
+
+    .leave-record {
+      background-color: #fff;
+      border-bottom: 1px solid #ddd;
+      padding: 1em;
+    }
+
+    .leave-record h4 {
+      margin: 0;
+      font-size: 1.2em;
+    }
+
+    .leave-record p {
+      margin: 0.5em 0;
+    }
+
+    .leave-record span {
+      font-weight: bold;
+    }
+
+    .approve-btn {
+      background-color: #007bff;
+      color: white;
+      padding: 0.5em 1em;
+      border: none;
+      cursor: pointer;
+    }
+
+    .approve-btn:disabled {
+      background-color: #ccc;
+      cursor: not-allowed;
+    }
+
+    .status {
+      color: green;
+      font-weight: bold;
+    }
+
+    .status.pending {
+      color: orange;
+    }
+
+    .status.rejected {
+      color: red;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="header">
+    <a href="#">首页</a> > 请假管理
+  </div>
+
+  <!-- 请假记录 -->
+  <div class="leave-record">
+    <h4>其他</h4>
+    <p><span>请假类型:</span> 其他</p>
+    <p><span>开始时间:</span> 2025-11-14 17:20:00</p>
+    <p><span>结束时间:</span> 2025-11-14 20:25:00</p>
+    <p><span>请假理由:</span> 外出谢谢老师</p>
+    <p><span>申请状态:</span> <span class="status pending">待审核</span></p>
+    <button class="approve-btn">申请</button>
+  </div>
+
+  <div class="leave-record">
+    <h4>节假日及寒暑假请假</h4>
+    <p><span>请假类型:</span> 节假日及寒暑假</p>
+    <p><span>开始时间:</span> 2025-06-20 16:36:00</p>
+    <p><span>结束时间:</span> 2025-08-25 16:36:00</p>
+    <p><span>请假理由:</span> 放假，感谢老师</p>
+    <p><span>申请状态:</span> <span class="status">审核通过</span></p>
+    <button class="approve-btn" disabled>已批准</button>
+  </div>
+
+  <div class="leave-record">
+    <h4>其他</h4>
+    <p><span>请假类型:</span> 其他</p>
+    <p><span>开始时间:</span> 2025-06-13 16:33:00</p>
+    <p><span>结束时间:</span> 2025-06-13 21:33:00</p>
+    <p><span>请假理由:</span> 个人原因</p>
+    <p><span>申请状态:</span> <span class="status rejected">已拒绝</span></p>
+    <button class="approve-btn" disabled>已拒绝</button>
+  </div>
+
+</body>
+</html>
